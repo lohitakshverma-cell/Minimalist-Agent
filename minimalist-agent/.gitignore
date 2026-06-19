@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
+*.log
+.vercel/
+
+# Keep these committed — they're needed at runtime
+# kb_chunks.json  ← DO commit this
+# data/           ← DO commit this
